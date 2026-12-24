@@ -64,7 +64,7 @@ function render(opened=false){
  const token=++cycle,key=location.hash.slice(1).toLowerCase(),l=Object.hasOwn(letters,key)?letters[key]:null;
  observer?.disconnect();document.body.className=l?.theme||'';document.querySelector('meta[name=theme-color]').content=l?.theme==='forest'?'#ecf0e2':'#f8f2e6';document.title=l?.title||'Dos regalos, dos momentos';
  if(!l){
- letterEl.innerHTML='<section class="choose-page"><div><p class="kicker">Una sorpresa de Navidad</p><h1>Dos regalos,<br>dos momentos.</h1></div><nav class="choose"><a href="#ikigai">'+stamp('ikigai')+'Un instante de calma<small>Ikigai</small></a><a href="#aventura">'+stamp('aventura')+'El arte de caminar<small>Naturaleza y aventura</small></a></nav></section>';scrollTop();return;
+ letterEl.innerHTML='<section class="choose-page"><div><h1>Una sorpresa de Navidad</h1><p class="lead">Escanea el código QR de tu regalo para abrir tu carta.</p></div></section>';scrollTop();return;
  }
  if(!opened){
  letterEl.innerHTML='<section class="cover">'+particles()+'<p class="kicker">Una carta para ti</p><h1>'+l.title+'</h1><p class="subtitle">'+l.lead+'</p><button class="envelope" aria-label="Abrir tu carta"><span class="sheet"></span><span class="folds"></span><span class="flap"></span>'+stamp(key)+'</button><p class="open-hint">Toca el sello para abrir</p><span class="arrow" aria-hidden="true">⌄</span></section>';
